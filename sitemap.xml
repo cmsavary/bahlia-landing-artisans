@@ -6,35 +6,35 @@
     <lastmod>2026-11-07</lastmod>
     <video:video>
       <video:thumbnail_loc>https://bahlia.fr/videos/appel-manque-tri-poster.jpg</video:thumbnail_loc>
-      <video:title>Plus aucun appel manqué</video:title>
+      <video:title>Ne perdez plus aucun client à cause d'un appel manqué</video:title>
       <video:description>Après un appel manqué, le client reçoit un SMS et l'IA trie sa réponse : alerte immédiate pour l'artisan si c'est urgent, prise de rendez-vous en ligne sinon.</video:description>
       <video:content_loc>https://bahlia.fr/videos/appel-manque-tri.mp4</video:content_loc>
       <video:duration>24</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://bahlia.fr/videos/devis-en-un-message-poster.jpg</video:thumbnail_loc>
-      <video:title>Un devis en un message</video:title>
+      <video:title>Créez vos devis automatiquement à partir d'un message</video:title>
       <video:description>Le message vocal d'un client est transcrit puis transformé automatiquement en devis envoyé en PDF.</video:description>
       <video:content_loc>https://bahlia.fr/videos/devis-en-un-message.mp4</video:content_loc>
       <video:duration>19</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://bahlia.fr/videos/factures-relancees-v2-poster.jpg</video:thumbnail_loc>
-      <video:title>Des factures relancées, jusqu'au paiement</video:title>
+      <video:title>Vos factures sont relancées automatiquement jusqu'au paiement</video:title>
       <video:description>Chaque matin, les factures en retard sont relancées. Le paiement est repéré sur le relevé bancaire, et un merci part au client.</video:description>
       <video:content_loc>https://bahlia.fr/videos/factures-relancees-v2.mp4</video:content_loc>
       <video:duration>30</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://bahlia.fr/videos/commandes-fournisseurs-poster.jpg</video:thumbnail_loc>
-      <video:title>Commandes de vos boutiques validées en un clic, bons fournisseurs automatisés</video:title>
+      <video:title>Centralisez les commandes de vos boutiques et préparez celles de vos fournisseurs</video:title>
       <video:description>Chaque boutique envoie sa commande par message. Le soir, vous ajustez, vous validez, et les bons partent chez vos fournisseurs.</video:description>
       <video:content_loc>https://bahlia.fr/videos/commandes-fournisseurs.mp4</video:content_loc>
       <video:duration>30</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://bahlia.fr/videos/reponses-mails-poster.jpg</video:thumbnail_loc>
-      <video:title>Des réponses aux mails prêtes à valider</video:title>
+      <video:title>Vos réponses aux e-mails sont rédigées automatiquement</video:title>
       <video:description>L'IA prépare la réponse à partir de vos informations. Vous approuvez, modifiez ou refusez : rien ne part sans votre accord.</video:description>
       <video:content_loc>https://bahlia.fr/videos/reponses-mails.mp4</video:content_loc>
       <video:duration>30</video:duration>
