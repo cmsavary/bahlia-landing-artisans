@@ -41,7 +41,7 @@ html.bahlia-demo-embed .bahlia-demo-badge{box-shadow:0 4px 14px rgba(36,18,77,.1
 .bahlia-demo-btn-soft{background:linear-gradient(rgba(255,255,255,.5),rgba(255,255,255,.1)),#EDE6FF}
 .bahlia-demo-test{display:flex;gap:.6cqw}
 
-.bahlia-demo-list{position:absolute;left:1.6cqw;top:7.6cqw;width:17.5cqw;box-sizing:border-box;padding:.9cqw .8cqw;border-radius:1.8cqw;font-size:clamp(9px,1.2cqw,14px)}
+.bahlia-demo-list{position:absolute;left:1.6cqw;top:7.6cqw;width:20cqw;box-sizing:border-box;padding:.9cqw .8cqw;border-radius:1.8cqw;font-size:clamp(9px,1.2cqw,14px)}
 .bahlia-demo-list h2{margin:0 0 .5cqw;padding:0 .4cqw;font-family:'Fredoka',system-ui,sans-serif;font-weight:600;font-size:1em;color:#4B3A78;letter-spacing:.02em}
 .bahlia-demo-list ul{list-style:none;margin:0;padding:0}
 .bahlia-demo-row{display:flex;align-items:center;gap:.6cqw;padding:.45cqw .4cqw;border-radius:1cqw;transition:background .3s}
@@ -74,7 +74,7 @@ html.bahlia-demo-embed .bahlia-demo-badge{box-shadow:0 4px 14px rgba(36,18,77,.1
 <body>
 <div class="bahlia-demo-page">
   <h1 class="bahlia-demo-h1">BahliA · une équipe d'agents IA</h1>
-  <div class="bahlia-demo-root" id="bahlia-demo-root" role="group" aria-label="Démo animée fictive : un village isométrique où des agents IA, un par département, se passent une campagne de service en service.">
+  <div class="bahlia-demo-root" id="bahlia-demo-root" role="group" aria-label="Démo animée fictive : un village isométrique où des agents IA, un par département, se passent une commande client de service en service.">
     <canvas class="bahlia-demo-canvas" id="bahlia-demo-canvas" width="640" height="400" aria-hidden="true"></canvas>
     <div class="bahlia-demo-layer" id="bahlia-demo-labels"></div>
 
@@ -85,7 +85,7 @@ html.bahlia-demo-embed .bahlia-demo-badge{box-shadow:0 4px 14px rgba(36,18,77,.1
 
     <header class="bahlia-demo-top bahlia-demo-glass">
       <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#FF7A1A"/><circle cx="20" cy="20" r="9" fill="#FFC93C"/><path d="M4 28c6-5 10 3 16-2s10 3 16-2" fill="none" stroke="#19C2B4" stroke-width="3.2" stroke-linecap="round"/></svg>
-      <span class="bahlia-demo-title" id="bahlia-demo-title">BahliA · une campagne en direct</span>
+      <span class="bahlia-demo-title" id="bahlia-demo-title">BahliA · une commande client en direct</span>
       <span class="bahlia-demo-spacer"></span>
       <span class="bahlia-demo-badge" id="bahlia-demo-badge">Démo fictive</span>
       <span class="bahlia-demo-test">
@@ -112,7 +112,7 @@ if(EMBED)document.documentElement.classList.add('bahlia-demo-embed');
 function $(id){return document.getElementById('bahlia-demo-'+id);}
 
 /* Texte de secours : identique à scenario.json (utilisé si le fichier ne charge pas, ex. ouverture en file://) */
-var FALLBACK={"enabled":["direction","strategie","contenu","design","presentation","ventes","rh","compta"],"departments":{"direction":{"label":"Direction","sub":"Orchestre l'équipe","idle":1,"active":2},"strategie":{"label":"Stratégie","sub":"Briefs","idle":0,"active":3},"contenu":{"label":"Contenu","sub":"Posts et carrousels","idle":0,"active":4},"design":{"label":"Design","sub":"Visuels","idle":0,"active":5},"presentation":{"label":"Présentation","sub":"Decks","idle":0,"active":2},"ventes":{"label":"Ventes","sub":"Prospects","idle":2,"active":3},"rh":{"label":"RH","sub":"Candidats et CV","idle":1,"active":2},"compta":{"label":"Compta","sub":"Factures et relances","idle":2,"active":3}},"ui":{"title":"BahliA · une campagne en direct","badge":"Démo fictive","placeholder":"Donne une mission à Stratégie…","launch":"Lancer","pause":"Pause","resume":"Reprendre","replay":"Rejouer","statusOn":"En cours","statusWait":"En attente","list":"Départements"},"handoff":"Je passe le relais à {to}","steps":[{"dept":"direction","say":"Brief reçu : campagne d'été pour un client","work":4},{"dept":"strategie","say":"Je choisis l'angle et le message clé","work":5},{"dept":"contenu","say":"J'écris les posts et le carrousel","work":5},{"dept":"design","say":"Je dessine les visuels de la campagne","work":5},{"dept":"presentation","say":"J'assemble le deck client","work":5}],"finish":{"default":"Deck client prêt","design":"Visuels prêts pour validation","presentation":"Deck client prêt"},"finishWork":4,"background":{"ventes":["Prospect qualifié","Relance préparée","Rendez-vous planifié"],"rh":["CV analysé","Candidat présélectionné","Offre rédigée"],"compta":["Facture envoyée","Relance programmée","Paiement reçu"]}};
+var FALLBACK={"enabled":["direction","serviceclient","ventes","achats","compta","rh"],"departments":{"direction":{"label":"Direction","sub":"Orchestre l'équipe","idle":1,"active":2},"serviceclient":{"label":"Service client","sub":"Appels et e-mails","idle":0,"active":3},"ventes":{"label":"Ventes","sub":"Devis et prospects","idle":0,"active":3},"achats":{"label":"Achats","sub":"Commandes fournisseurs","idle":0,"active":2},"compta":{"label":"Compta","sub":"Factures et relances","idle":0,"active":3},"rh":{"label":"RH","sub":"Plannings et congés","idle":1,"active":2}},"ui":{"title":"BahliA · une commande client en direct","badge":"Démo fictive","placeholder":"Donne une mission au Service client…","launch":"Lancer","pause":"Pause","resume":"Reprendre","replay":"Rejouer","statusOn":"En cours","statusWait":"En attente","list":"Départements"},"handoff":"Je passe le relais à {to}","steps":[{"dept":"direction","say":"Un client appelle pour une commande","work":4},{"dept":"serviceclient","say":"Je note et résume sa demande","work":5},{"dept":"ventes","say":"Je prépare le devis","work":5},{"dept":"achats","say":"Je commande chez les fournisseurs","work":5},{"dept":"compta","say":"J'envoie la facture et je suis le paiement","work":5}],"finish":{"default":"Demande traitée de bout en bout"},"finishWork":4,"background":{"rh":["Planning mis à jour","Congé enregistré","Candidature reçue"]}};
 
 /* Charte (valeurs relevées dans index.html du site) */
 var C={indigo:'#24124D',indigo2:'#3A2480',violet:'#4B3A78',lav:'#EDE6FF',lav2:'#B9A2F5',cream:'#FFF7EA',cream2:'#FFF4DC',yellow:'#FFC93C',teal:'#19C2B4',orange:'#FF7A1A',rose:'#F7B6C2',purple:'#5B2FC4'};
@@ -212,7 +212,7 @@ var BUILD={
     var A=hip(x,bx,by2,3,3,16,15,C.indigo2);
     sun(x,A[0],A[1]-4,4);
   }},
-  strategie:{a:4,b:4,up:50,lab:42,draw:function(x,bx,by,act){
+  serviceclient:{a:4,b:4,up:50,lab:42,draw:function(x,bx,by,act){
     box(x,bx,by,4,4,28,C.cream2,dark(C.cream2,.14),'#FFFBF0');
     facade(x,bx,by,4,4,28,act,C.orange);
     var A=hip(x,bx,by,4,4,28,15,C.orange);
@@ -221,7 +221,7 @@ var BUILD={
     /* fanion */
     line(x,C.indigo,A[0],A[1],A[0],A[1]-9);poly(x,C.yellow,[[A[0],A[1]-9],[A[0]+6,A[1]-7],[A[0],A[1]-5]]);
   }},
-  contenu:{a:4,b:4,up:46,lab:38,draw:function(x,bx,by,act){
+  achats:{a:4,b:4,up:46,lab:38,draw:function(x,bx,by,act){
     box(x,bx,by,4,4,26,C.lav,dark(C.lav,.16),C.teal);
     var P=wallPts(bx,by,4,4);bandL(x,P,32,21,C.teal);
     facade(x,bx,by,4,4,22,act,C.teal);
@@ -309,7 +309,7 @@ function cloudSprite(w){var v=mkc(w+8,26),x=v[1];disc(x,'#FFFFFF',12,16,8);disc(
 /* ------------------------------------------------------------------ */
 /* Agents                                                             */
 /* ------------------------------------------------------------------ */
-var AG={direction:{body:C.indigo2,hair:'#24124D',skin:'#F4C7A1',hat:C.yellow},strategie:{body:C.orange,hair:'#7A4B2A',skin:'#E8B08A'},contenu:{body:C.teal,hair:'#24124D',skin:'#C98E62'},design:{body:C.rose,hair:'#C0562F',skin:'#F4C7A1'},presentation:{body:C.yellow,hair:'#4B3A78',skin:'#8D5A3B'},ventes:{body:C.purple,hair:'#24124D',skin:'#E8B08A'},rh:{body:C.lav2,hair:'#7A4B2A',skin:'#F4C7A1'},compta:{body:'#3FA7D6',hair:'#24124D',skin:'#C98E62'}};
+var AG={direction:{body:C.indigo2,hair:'#24124D',skin:'#F4C7A1',hat:C.yellow},serviceclient:{body:C.orange,hair:'#7A4B2A',skin:'#E8B08A'},achats:{body:C.teal,hair:'#24124D',skin:'#C98E62'},design:{body:C.rose,hair:'#C0562F',skin:'#F4C7A1'},presentation:{body:C.yellow,hair:'#4B3A78',skin:'#8D5A3B'},ventes:{body:C.purple,hair:'#24124D',skin:'#E8B08A'},rh:{body:C.lav2,hair:'#7A4B2A',skin:'#F4C7A1'},compta:{body:'#3FA7D6',hair:'#24124D',skin:'#C98E62'}};
 function agentSprite(p,back,frame){var v=mkc(12,18),x=v[1];
   rect(x,p.hair,3,1,6,3,0);x.fillStyle=p.hair;x.fillRect(3,1,6,3);
   x.fillStyle=back?p.hair:p.skin;x.fillRect(3,4,6,4);
@@ -338,7 +338,7 @@ try{
 function start(S){
 var enabled=S.enabled.filter(function(id){return BUILD[id]&&S.departments[id];});
 if(enabled.indexOf('direction')<0)enabled.unshift('direction');
-var RING=['strategie','contenu','design','presentation','compta','rh','ventes'],ANG=[0,51,103,154,206,257,309],RX=170,RY=104;
+var RING=['serviceclient','ventes','achats','compta','rh'],ANG=[0,72,144,216,288],RX=170,RY=104;
 
 /* ---------- UI texte ---------- */
 $('title').textContent=S.ui.title;$('badge').textContent=S.ui.badge;
@@ -457,7 +457,7 @@ for(var s2=0;s2<2*N-1;s2++)for(i=0;i<N;i++){j=s2-i;if(j<0||j>=N||!land[i][j])con
 var agents={},bgIds=[];
 function homeOf(id){var b=blds[id];return [b.door[0]+.5+.4,b.door[1]+.5-.4];}
 function visitOf(id){var b=blds[id];return [b.door[0]+.5-.4,b.door[1]+.5+.4];}
-enabled.forEach(function(id){var h=homeOf(id);agents[id]={id:id,pos:h.slice(),mv:null,face:[0,1],mode:'idle',ph:R()*6};if(id==='ventes'||id==='rh'||id==='compta')bgIds.push(id);});
+enabled.forEach(function(id){var h=homeOf(id);agents[id]={id:id,pos:h.slice(),mv:null,face:[0,1],mode:'idle',ph:R()*6};if(id==='rh')bgIds.push(id);});
 function mkPath(pts){var clean=[pts[0]],cum=[0];for(var k=1;k<pts.length;k++){var d=Math.hypot(pts[k][0]-clean[clean.length-1][0],pts[k][1]-clean[clean.length-1][1]);if(d>1e-6){clean.push(pts[k]);cum.push(cum[cum.length-1]+d);}}return {pts:clean,cum:cum,len:cum[cum.length-1]};}
 function routePath(a,b){var t=tiles(a,b),pts=[homeOf(a)];t.forEach(function(q){pts.push([q[0]+.5,q[1]+.5]);});pts.push(visitOf(b));return mkPath(pts);}
 function reversePath(p){return mkPath(p.pts.slice().reverse());}
@@ -514,7 +514,7 @@ function startLoop(){
   /* fin de boucle */
   at(t+S.finishWork,function(){setActive('direction',false);clearBubble('direction');running=true;paint();},g);
   at(t+S.finishWork+3.2,function(){startLoop();},g);
-  /* activité en parallèle (Ventes, RH, Compta) */
+  /* activité en parallèle (RH) */
   bgIds.forEach(function(id){(function loop(delay){at(delay,function(){var txt=S.background[id];if(txt&&txt.length){var m=txt[Math.floor(Math.random()*txt.length)];say(id,m,2.4,true);counts[id]=S.departments[id].idle+Math.floor(Math.random()*3);paint();agents[id].hop=.4;}loop(2.5+Math.random()*2.5);},g);})(1+Math.random()*2.5);});
 }
 function spawnConf(){var b=blds.direction,o=iso(b.ctr[0],b.ctr[1]),cols=[C.yellow,C.teal,C.orange,C.rose,'#FFFFFF'];for(var k=0;k<46;k++){conf.push({x:o[0],y:o[1]-60,vx:(Math.random()-.5)*60,vy:-30-Math.random()*50,c:cols[k%5],life:2.4});}}
